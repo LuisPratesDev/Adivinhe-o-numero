@@ -1,0 +1,12 @@
+JOGO: Adivinhe o Número
+
+DESENVOLVIMENTO
+Desenvolvido por Luis Fernando
+
+TECNOLOGIAS
+Linguagem C
+GCC (GNU Compiler Collection)
+
+AGRADECIMENTOS
+Obrigado por jogar!
+Espero que tenha se divertido.
